@@ -2,6 +2,12 @@
 
 A web-based Islamic Inheritance (Faraid) calculator powered by Google's Gemini AI. This application provides an interactive chat interface to help calculate the distribution of inheritance according to Islamic law.
 
+## Screenshots
+
+![Faraid Calculator Interface](ss1.png)
+
+![Faraid Calculator Chat](ss2.png)
+
 ## Features
 
 - 🤖 **AI-Powered Calculations**: Uses Google Gemini AI to guide users through Faraid calculations
@@ -39,13 +45,13 @@ A web-based Islamic Inheritance (Faraid) calculator powered by Google's Gemini A
    PROJECT_ID=your-google-cloud-project-id
    LOCATION=us-central1
    GEMINI_MODEL=gemini-1.5-flash-001
-   CREDENTIALS_FILE=testllm.json
+   CREDENTIALS_FILE=cred.json
    SESSION_NAME=faraid_calculator
    ```
 
 4. **Place your Google Cloud service account JSON file**
    - Download your service account key from Google Cloud Console
-   - Save it as `testllm.json` in the project root (or update `CREDENTIALS_FILE` in `.env`)
+   - Save it as `cred.json` in the project root (or update `CREDENTIALS_FILE` in `.env`)
 
 5. **Enable Vertex AI API**
    - Go to [Google Cloud Console](https://console.cloud.google.com/)
@@ -61,7 +67,7 @@ A web-based Islamic Inheritance (Faraid) calculator powered by Google's Gemini A
 | `PROJECT_ID` | Your Google Cloud Project ID | `mainsukasuka` |
 | `LOCATION` | Vertex AI location | `us-central1` |
 | `GEMINI_MODEL` | Gemini model version | `gemini-1.5-flash-001` |
-| `CREDENTIALS_FILE` | Path to service account JSON | `testllm.json` |
+| `CREDENTIALS_FILE` | Path to service account JSON | `cred.json` |
 | `SESSION_NAME` | PHP session name | `faraid_calculator` |
 
 ### Supported Locations
@@ -112,11 +118,11 @@ A web-based Islamic Inheritance (Faraid) calculator powered by Google's Gemini A
 ```
 faraid/
 ├── index.php          # Main application file (single-file POC)
-├── testllm.json       # Google Cloud service account credentials
+├── cred.json          # Google Cloud service account credentials
 ├── .env               # Environment configuration (create from env.example)
 ├── env.example        # Example environment file
 ├── README.md          # This file
-└── SETUP.md          # Detailed setup instructions
+└── SETUP.md           # Detailed setup instructions
 ```
 
 ## Google Cloud Setup
@@ -161,12 +167,12 @@ faraid/
 
 ### "Credentials file not found"
 
-- Make sure `testllm.json` exists in the project root
+- Make sure `cred.json` exists in the project root
 - Or update `CREDENTIALS_FILE` in `.env` to point to the correct file
 
 ## Security Notes
 
-- **Never commit** `.env` or `testllm.json` to version control
+- **Never commit** `.env` or `cred.json` to version control
 - Keep your service account keys secure
 - Use environment variables for sensitive configuration in production
 - Consider using Google Cloud Secret Manager for production deployments

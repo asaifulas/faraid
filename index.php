@@ -59,7 +59,7 @@ function getEnvVar($key, $default = null) {
 }
 
 // Load credentials
-$CREDENTIALS_FILE = getEnvVar('CREDENTIALS_FILE', 'testllm.json');
+$CREDENTIALS_FILE = getEnvVar('CREDENTIALS_FILE', 'cred.json');
 $CREDENTIALS_FILE = __DIR__ . '/' . $CREDENTIALS_FILE;
 if (!file_exists($CREDENTIALS_FILE)) {
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {

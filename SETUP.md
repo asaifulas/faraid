@@ -12,7 +12,7 @@
    PROJECT_ID=your-project-id
    LOCATION=us-central1
    GEMINI_MODEL=gemini-1.5-flash-001
-   CREDENTIALS_FILE=testllm.json
+   CREDENTIALS_FILE=cred.json
    SESSION_NAME=faraid_calculator
    ```
 
@@ -37,7 +37,7 @@
 1. Enable Vertex AI API in your Google Cloud Console
 2. Create a service account with Vertex AI User role
 3. Download the service account JSON key
-4. Place it in the project root as `testllm.json` (or update CREDENTIALS_FILE in .env)
+4. Place it in the project root as `cred.json` (or update CREDENTIALS_FILE in .env)
 
 ## Usage
 
